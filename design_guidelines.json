@@ -1,0 +1,93 @@
+{
+  "theme": "dark",
+  "archetype": "7 (Electric & Neon) combined with 4 (High-Contrast)",
+  "colors": {
+    "background": "#0A0A0F",
+    "surface": "rgba(255, 255, 255, 0.05)",
+    "surface_hover": "rgba(255, 255, 255, 0.1)",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "primary": "#4FFFA0",
+    "primary_hover": "#3AD686",
+    "primary_foreground": "#0A0A0F",
+    "danger": "#FF453A",
+    "danger_foreground": "#FFFFFF",
+    "info": "#0A84FF",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A1A1AA"
+  },
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "Inter",
+    "h1": "text-4xl sm:text-5xl font-bold tracking-tight text-white",
+    "h2": "text-2xl sm:text-3xl font-semibold tracking-tight text-white",
+    "h3": "text-xl sm:text-2xl font-medium tracking-tight text-white",
+    "body": "text-base text-[#A1A1AA] leading-relaxed",
+    "button": "text-lg font-semibold tracking-wide"
+  },
+  "spacing": {
+    "container_padding": "p-6 sm:p-8",
+    "section_gap": "gap-8 sm:gap-12",
+    "border_radius": "rounded-2xl sm:rounded-3xl"
+  },
+  "layout": {
+    "desktop_wrapper": "flex items-center justify-center min-h-screen bg-neutral-950 p-4",
+    "mobile_frame": "w-full max-w-[430px] h-[932px] max-h-[95vh] bg-[#0A0A0F] rounded-[40px] shadow-2xl overflow-hidden relative ring-1 ring-white/10 flex flex-col",
+    "grid_bento": "grid grid-cols-2 gap-4",
+    "screen_content": "flex-1 overflow-y-auto overflow-x-hidden no-scrollbar pb-24"
+  },
+  "components": {
+    "glass_card": "bg-white/5 backdrop-blur-xl border border-white/10 rounded-3xl p-6 shadow-lg",
+    "primary_button": "w-full bg-[#4FFFA0] text-[#0A0A0F] py-4 rounded-full font-bold text-lg hover:bg-[#3AD686] transition-colors focus:ring-4 focus:ring-[#4FFFA0]/30 outline-none",
+    "danger_button": "w-full bg-[#FF453A] text-white py-4 rounded-full font-bold text-lg hover:bg-red-600 transition-colors shadow-[0_0_20px_rgba(255,69,58,0.4)] focus:ring-4 focus:ring-[#FF453A]/30 outline-none",
+    "icon_button": "p-4 rounded-full bg-white/10 text-white hover:bg-white/20 transition-all border border-white/5",
+    "huge_mic": "w-32 h-32 rounded-full bg-[#4FFFA0]/20 flex items-center justify-center relative shadow-[0_0_40px_rgba(79,255,160,0.3)]",
+    "huge_mic_inner": "w-24 h-24 rounded-full bg-[#4FFFA0] flex items-center justify-center text-[#0A0A0F]"
+  },
+  "motion": {
+    "page_transition": "animate-in fade-in slide-in-from-bottom-4 duration-500",
+    "pulse_ring": "animate-ping absolute inset-0 rounded-full bg-[#4FFFA0] opacity-20",
+    "hover_lift": "hover:-translate-y-1 transition-transform duration-300"
+  },
+  "accessibility": {
+    "contrast_ratio": "Ensure minimum 4.5:1 for text against backgrounds",
+    "focus_states": "All interactive elements must have clear focus-visible rings using focus:ring-2 focus:ring-[#4FFFA0]",
+    "screen_reader": "Use semantic HTML, aria-labels for icon buttons, and aria-live regions for dynamic text updates like TTS."
+  },
+  "media": {
+    "live_camera_bg": {
+      "url": "https://images.unsplash.com/photo-1707872470559-3a3f4d50fae4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwzfHx1cmJhbiUyMHN0cmVldCUyMHBlZGVzdHJpYW4lMjBwb3Z8ZW58MHx8fHwxNzc4MDEzOTM1fDA&ixlib=rb-4.1.0&q=85",
+      "description": "Urban street POV for live camera feature background"
+    },
+    "map_bg": {
+      "url": "https://images.unsplash.com/photo-1693763552188-4ac791a0dc63?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwxfHxkYXJrJTIwc3RyZWV0JTIwbWFwJTIwdG9wJTIwdmlld3xlbnwwfHx8fDE3NzgwMTM5NDB8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Dark map top view for navigation feature"
+    },
+    "contact_mother": {
+      "url": "https://images.unsplash.com/photo-1629540266304-fff9c67b7660?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwyfHxzbWlsaW5nJTIwbWF0dXJlJTIwd29tYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzgwMTM5MzV8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Portrait for Mother contact card"
+    },
+    "contact_brother": {
+      "url": "https://images.unsplash.com/photo-1628619487925-e9b8fc4c6b08?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTJ8MHwxfHNlYXJjaHwyfHxzbWlsaW5nJTIweW91bmclMjBtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NzgwMTM5MzV8MA&ixlib=rb-4.1.0&q=85",
+      "description": "Portrait for Brother contact card"
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "instructions": "Use lucide-react. Ensure scalable sizes. Provide standard sizes and scale up to w-10/12 as needed."
+  },
+  "instructions_to_main_agent": [
+    "Build a robust single-page React app (e.g., using a router or state-based screen manager) inside a desktop mobile frame layout wrapper.",
+    "Implement the 'mobile_frame' wrapping everything. Outside it, use a very dark neutral background (bg-neutral-950) to frame the device view.",
+    "Adhere strictly to WCAG contrast requirements. Neon green text must only be used if large enough or tested. Use neon green for backgrounds with dark text, or neon green text on black backgrounds.",
+    "All interactive elements MUST have a 'data-testid' attribute (e.g., data-testid='home-navigation-card').",
+    "For the Splash Screen, use Framer Motion for pulsing loader ring.",
+    "For Name Entry onboarding, use Shadcn Input customized to dark/glassmorphic styling with a primary submit button.",
+    "For the Live Camera Screen, use the provided 'live_camera_bg' image. Add an overlay and absolutely positioned divs styled as bounding boxes (border-2 border-green-400, etc.) with confidence labels. Implement bottom TTS caption bar and top danger alert strip.",
+    "For the Navigation Screen, use 'map_bg' slightly darkened, overlay glassmorphic direction cards over it.",
+    "For Text Reader, focus heavily on OCR-highlighted text block layout with play/pause/repeat controls and progress bar.",
+    "For Emergency SOS Screen, create a massive red hold-to-send button pulsing with a red glow.",
+    "Include the fonts (Outfit and Inter) in the app index.html via Google Fonts, and configure tailwind to use them.",
+    "Utilize Shadcn components (Switch, Input) heavily customized to fit the glassmorphic dark theme without looking generic.",
+    "Add a sticky/fixed Bottom Tab Bar for main navigation (e.g., Home, Features, Settings) sitting within the mobile frame."
+  ]
+}
